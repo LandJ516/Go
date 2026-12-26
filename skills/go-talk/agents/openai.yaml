@@ -1,0 +1,4 @@
+interface:
+  display_name: "Go 智能体 · 对话"
+  short_description: "用自然短句交流，点出稿件中最影响理解的地方，给出具体改法"
+  default_prompt: "请用 $go-talk 说说这段话哪里读不顺，再给我一个具体改法。"
