@@ -1,0 +1,4 @@
+interface:
+  display_name: "Go 智能体 · 项目写作"
+  short_description: "直接起草和审查中文项目申报书，凝练科学问题，写明技术路线和验收依据"
+  default_prompt: "请用 $go-project 根据下面的项目材料起草技术路线，并核对各项研究内容与验证方案的对应关系。"
