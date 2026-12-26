@@ -1,0 +1,4 @@
+interface:
+  display_name: "Go 智能体 · 写作"
+  short_description: "读取最新写作规则，按既有论证思路和表达习惯起草、润色或审查科研项目书"
+  default_prompt: "请用 $go-write 按已积累的写作规则润色这段项目书，保持技术含义和事实不变。"

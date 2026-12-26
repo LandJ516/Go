@@ -1,0 +1,17 @@
+# Only publish the program and its usage examples.
+*
+!.gitignore
+!README.md
+!install.py
+!tests/
+!tests/test_memory.py
+!skills/
+!skills/go-learn/
+!skills/go-write/
+!skills/go-*/SKILL.md
+!skills/go-*/agents/
+!skills/go-*/agents/openai.yaml
+!skills/go-learn/references/
+!skills/go-learn/references/record.md
+!skills/go-write/scripts/
+!skills/go-write/scripts/memory.py

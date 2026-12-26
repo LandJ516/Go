@@ -1,0 +1,4 @@
+interface:
+  display_name: "Go 智能体 · 学习"
+  short_description: "对比原稿与修订稿，逐段提炼论证、结构和笔锋，持续更新本地写作规则"
+  default_prompt: "请用 $go-learn 对比这份原稿和修订稿，更新本地写作规则并说明本次变化。"
